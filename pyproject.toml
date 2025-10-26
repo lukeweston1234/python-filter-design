@@ -1,0 +1,10 @@
+[project]
+name = "filter-designer"
+version = "0.1.0"
+description = "Quick Filter Design Repo"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "matplotlib"
+]
